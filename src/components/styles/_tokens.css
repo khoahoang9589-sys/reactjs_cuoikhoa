@@ -1,0 +1,86 @@
+:root {
+  /* Font */
+  --font-primary: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-heading: var(--font-primary);
+
+  /* Brand & Surface Colors (Airbnb Coral + Clean Neutrals) */
+  --color-primary: #ff385c;
+  --color-primary-dark: #e00b41;
+  --color-primary-light: #fff0f3;
+  --color-bg: #f7f7f9;
+  --color-surface: #ffffff;
+  --color-text: #222222;
+  --color-muted: #717171;
+  --color-accent: #008a05;
+  --color-danger: #dc2626;
+  --color-warning: #f59e0b;
+
+  /* RGB variants for rgba() */
+  --color-primary-rgb: 255, 56, 92;
+  --color-accent-rgb: 0, 138, 5;
+  --color-danger-rgb: 220, 38, 38;
+  --color-warning-rgb: 245, 158, 11;
+  --color-surface-overlay-rgb: 255, 255, 255;
+
+  /* Layout */
+  --sidebar-width: 220px;
+  --sidebar-width-collapsed: 64px;
+  --sidebar-width-mobile: 260px;
+  --navbar-height: 72px;
+
+  /* Containers */
+  --container-sm: 720px;
+  --container-md: 960px;
+  --container-lg: 1200px;
+  --container-main: 1440px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 999px;
+
+  /* Shadow */
+  --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.06);
+  --shadow-medium: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --shadow-sidebar: 4px 0 12px rgba(0, 0, 0, 0.15);
+
+  /* Transition */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.25s ease;
+
+  /* Bootstrap overrides */
+  --bs-primary: var(--color-primary);
+  --bs-primary-rgb: 255, 56, 92;
+  --bs-body-color: var(--color-text);
+  --bs-body-bg: var(--color-bg);
+  --bs-border-color: #dddddd;
+  --bs-border-radius: var(--radius-md);
+}
+
+html[data-theme='dark'] {
+  --color-primary: #ff5a79;
+  --color-primary-dark: #ff385c;
+  --color-primary-light: #2d161c;
+  --color-bg: #121212;
+  --color-surface: #1e1e1e;
+  --color-text: #e4e4e7;
+  --color-muted: #a1a1aa;
+  --color-accent: #22c55e;
+  --color-danger: #ef4444;
+  --color-warning: #fbbf24;
+
+  --color-primary-rgb: 255, 90, 121;
+  --color-accent-rgb: 34, 197, 94;
+  --color-danger-rgb: 239, 68, 68;
+  --color-warning-rgb: 251, 191, 36;
+  --color-surface-overlay-rgb: 18, 18, 18;
+
+  --bs-primary: var(--color-primary);
+  --bs-primary-rgb: 255, 90, 121;
+  --bs-body-color: var(--color-text);
+  --bs-body-bg: var(--color-bg);
+  --bs-border-color: #383838;
+  --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.35);
+  --shadow-medium: 0 8px 24px rgba(0, 0, 0, 0.45);
+}

@@ -1,0 +1,21 @@
+.auth-wrapper {
+  min-height: calc(100vh - var(--navbar-height) - 160px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 480px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--bs-border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-medium);
+  padding: 28px;
+}
+
+.auth-card--wide {
+  max-width: 580px;
+}

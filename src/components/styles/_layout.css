@@ -1,0 +1,84 @@
+/* Client Shell */
+.client-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg);
+}
+
+.client-main {
+  flex: 1;
+}
+
+.client-footer {
+  background-color: var(--color-surface);
+  border-top: 1px solid var(--bs-border-color);
+  color: var(--color-muted);
+}
+
+/* Admin App Shell (100vh viewport containment with internal scroll) */
+.app-shell {
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  background: var(--color-bg);
+  overflow: hidden;
+}
+
+.app-right {
+  flex: 1;
+  background: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow-y: auto;
+  border-radius: var(--bs-border-radius);
+  margin: 10px 10px 10px 0;
+  border: 1px solid var(--bs-border-color);
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 24px;
+  overflow: visible;
+}
+
+.app-section {
+  width: 100%;
+  max-width: var(--container-md);
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--bs-border-color);
+  box-shadow: var(--shadow-soft);
+  padding: 24px;
+}
+
+.app-page-wrap {
+  width: 100%;
+  max-width: var(--container-main);
+}
+
+.app-footer {
+  flex-shrink: 0;
+  padding: 12px 24px 18px;
+  display: flex;
+  justify-content: center;
+  color: var(--color-muted);
+  font-size: 12px;
+  border-top: 1px solid var(--bs-border-color);
+}
+
+@media (max-width: 767px) {
+  .app-right {
+    margin: 0;
+    border-radius: 0;
+    border: none;
+  }
+
+  .app-main {
+    padding: 16px;
+  }
+}
