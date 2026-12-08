@@ -6,3 +6,6 @@
 @import './styles/_sidebar.css';
 @import './styles/_home.css';
 @import './styles/_auth.css';
+@import './styles/_rooms.css';
+@import './styles/_profile.css';
+@import './styles/_admin.css';

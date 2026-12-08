@@ -2,6 +2,7 @@ import { createSlice } from '@reduxjs/toolkit';
 import axios from 'axios';
 import { DEFAULT_PAGE_SIZE } from '../../constants/appConstants';
 import http, { extractApiErrorMessage } from '../../middlewares/http';
+import { callApi, saveEntity } from '../thunkHelpers';
 
 const initialState = {
   locations: [],
@@ -111,3 +112,30 @@ export const getAllViTriThunk = (signal) => async (dispatch) => {
     return { ok: false, message: extractApiErrorMessage(err) };
   }
 };
+
+export const getViTriByIdThunk = (id, signal) => async (dispatch) => {
+  const result = await callApi(
+    { url: `/api/vi-tri/${id}`, signal, skipLoading: true },
+    'Không tìm thấy vị trí.',
+  );
+  if (result.ok) dispatch(setSelectedLocation(result.content));
+  return result;
+};
+
+export const saveViTriThunk =
+  ({ id, values, imageFile }) =>
+  () =>
+    saveEntity({
+      id,
+      baseUrl: '/api/vi-tri',
+      values,
+      imageUpload: {
+        file: imageFile,
+        url: '/api/vi-tri/upload-hinh-vitri',
+        param: 'maViTri',
+      },
+      messages: { save: 'Không thể lưu vị trí.', upload: 'tải ảnh vị trí thất bại.' },
+    });
+
+export const deleteViTriThunk = (id) => () =>
+  callApi({ method: 'delete', url: `/api/vi-tri/${id}` }, 'Không thể xóa vị trí.');

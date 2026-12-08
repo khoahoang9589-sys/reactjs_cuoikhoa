@@ -15,3 +15,5 @@ export const USER_ROLES = {
 };
 
 export const DEFAULT_PAGE_SIZE = 8;
+
+export const DEFAULT_ADMIN_PAGE_SIZE = 10;
