@@ -7,6 +7,7 @@
 - Component dùng chung: `Header`, `Footer`, `Sidebar`, `Pagination`, `Loading`, `SearchBox`
 2. Trang Chủ (`/`) — danh sách vị trí, search, phân trang
 3. Đăng ký (`/dang-ky`) + Đăng nhập (`/dang-nhap`)
+4. Deploy Vercel.
 
 ### Trung
 1. Danh sách phòng theo vị trí (`/phong-thue/vi-tri/:maViTri`)
